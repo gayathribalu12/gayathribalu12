@@ -3,7 +3,7 @@
 ## Hey! 👋
 
 <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=visitors&color=6c63ff&style=flat-square" />
-<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=followers"><img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Follow&logo=github&style=flat-square&color=161b22&labelColor=161b22" /></a>
+<a href="https://github.com/gayathribalu12tab=followers"><img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Follow&logo=github&style=flat-square&color=161b22&labelColor=161b22" /></a>
 <a href="https://linkedin.com/in/gayathribalu-7635921b1"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:gayathribalu215@gmail.com"><img src="https://img.shields.io/badge/Email-reach%20me-6c63ff?style=flat-square&logo=gmail&logoColor=white" /></a>
 
