@@ -165,12 +165,12 @@ A computer vision system that translates gestures and body movements into text f
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark&bg_color=0d1117&border_color=30363d&title_color=8b83ff&icon_color=6c63ff&text_color=c9d1d9" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=dark&bg_color=0d1117&border_color=30363d&title_color=8b83ff&text_color=c9d1d9" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=https://github.com/gayathribalu12&show_icons=true&theme=dark&bg_color=0d1117&border_color=30363d&title_color=8b83ff&icon_color=6c63ff&text_color=c9d1d9" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=https://github.com/gayathribalu12&layout=compact&theme=dark&bg_color=0d1117&border_color=30363d&title_color=8b83ff&text_color=c9d1d9" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=dark&background=0d1117&border=30363d&ring=6c63ff&fire=8b83ff&currStreakLabel=c9d1d9" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=https://github.com/gayathribalu12&theme=dark&background=0d1117&border=30363d&ring=6c63ff&fire=8b83ff&currStreakLabel=c9d1d9" />
 </p>
 
 <br>
