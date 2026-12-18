@@ -1,6 +1,8 @@
-<img src="banner.png" width="600" alt="Gayathri P - AI / ML Enthusiast" />
+<div align="center">
+  <img src="banner.png" width="600" alt="Gayathri P - AI / ML Enthusiast" />
+</div>
 
-## Hey! 👋
+## Hey! 
 
 <img src="https://komarev.com/ghpvc/?username=gayathribalu12&label=visitors&color=6c63ff&style=flat-square" />
 <a href="https://github.com/gayathribalu12?tab=followers"><img src="https://img.shields.io/github/followers/gayathribalu12?label=Follow&logo=github&style=flat-square&color=161b22&labelColor=161b22" /></a>
